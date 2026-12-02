@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "awards": [
     {
       "id": "asc-carte",
@@ -398,16 +398,16 @@
       "org": "North Central Sociological Association",
       "type": "Manuscript",
       "field": "General scholarship",
-      "deadline": "2026-12-01",
+      "deadline": "2027-01-06",
       "route": "Direct submission",
       "publication": "Check publication rules",
-      "eligibility": "Regional MA/PhD eligibility must be verified; conference abstract due Dec 1, full paper Jan 6, 2027; all authors current graduate students.",
+      "eligibility": "MA/PhD students in the NCSA region; all authors must be current graduate students. Conference presentation submission was required by December 1, 2026; only those who met that prerequisite can submit full papers by January 6, 2027. Winners expected to present at annual meeting. Maximum 7,000 words.",
       "url": "https://www.ncsanet.org/students/seidler-competition/",
       "cycle": "2027 call",
       "prize": "$150–$200",
       "fit": 2,
       "added": "2026-11-25",
-      "checked": "2026-11-25"
+      "checked": "2026-12-02"
     },
     {
       "id": "akd-grad",
