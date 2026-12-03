@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-02T14:52:59.000Z",
+  "lastUpdated": "2026-12-03T14:11:25.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2754,11 +2754,29 @@ window.TRACKER_DATA = {
       "source": "SPLC official application, verified December 2, 2026",
       "future": false,
       "dateAdded": "2026-12-02"
+    },
+    {
+      "id": "doj-ealb-law-2027",
+      "title": "Summer 2027 Legal Volunteer Intern — Enforcement & Affirmative Litigation Branch",
+      "organization": "U.S. Department of Justice",
+      "category": "Future JD watchlist",
+      "arrangement": "In person",
+      "location": "Washington, DC",
+      "pay": "Unpaid",
+      "deadline": "February 15, 2027",
+      "eligibility": "Law students only",
+      "fit": 85,
+      "why": "Federal enforcement, investigations, data privacy and public-interest litigation.",
+      "details": "Current 1L or 2L students; U.S. citizenship required. 40 hours/week for 8–10 weeks. First-year law students may apply beginning December 1, 2026.",
+      "url": "https://www.justice.gov/legal-careers/job/unpaid-law-student-volunteer-civil-division-enforcement-and-affirmative",
+      "source": "DOJ official vacancy, verified December 3, 2026",
+      "future": true,
+      "dateAdded": "2026-12-03"
     }
   ],
-  "lastSearched": "2026-12-02T14:52:59.000Z",
+  "lastSearched": "2026-12-03T14:11:25.000Z",
   "newSinceLastRefresh": 1,
   "newJobIds": [
-    "splc-meal-2027"
+    "doj-ealb-law-2027"
   ]
 };
