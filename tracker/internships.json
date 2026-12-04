@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T14:11:25.000Z",
+  "lastUpdated": "2026-12-04T14:45:33.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2772,11 +2772,29 @@
       "source": "DOJ official vacancy, verified December 3, 2026",
       "future": true,
       "dateAdded": "2026-12-03"
+    },
+    {
+      "id": "sdny-woods-law-2027",
+      "title": "Summer 2027 Judicial Internship / Externship — Judge Gregory H. Woods",
+      "organization": "U.S. District Court, Southern District of New York",
+      "category": "Future JD watchlist",
+      "arrangement": "Remote / hybrid / in person",
+      "location": "New York, NY",
+      "pay": "Not stated",
+      "deadline": "April 2, 2027 (rolling until filled)",
+      "eligibility": "Law students only",
+      "fit": 80,
+      "why": "Federal judicial research, legal writing and exposure to civil and criminal proceedings.",
+      "details": "Full-time summer applications accepted beginning December 1, 2026; in-person strongly preferred, remote and hybrid possible. 1L, 2L, 3L and LLM students encouraged. Apply by email with cover letter, resume, law school transcript and writing sample.",
+      "url": "https://wp.nysd.uscourts.gov/sites/default/files/practice_documents/GHW%20Woods%20Internship%20Hiring%20Info%202026%2010%2013.pdf#page=1",
+      "source": "Official court hiring notice, verified December 4, 2026",
+      "future": true,
+      "dateAdded": "2026-12-04"
     }
   ],
-  "lastSearched": "2026-12-03T14:11:25.000Z",
+  "lastSearched": "2026-12-04T14:45:33.000Z",
   "newSinceLastRefresh": 1,
   "newJobIds": [
-    "doj-ealb-law-2027"
+    "sdny-woods-law-2027"
   ]
 }
