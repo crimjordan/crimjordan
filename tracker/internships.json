@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T14:45:33.000Z",
+  "lastUpdated": "2026-12-06T14:41:31.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2792,9 +2792,7 @@
       "dateAdded": "2026-12-04"
     }
   ],
-  "lastSearched": "2026-12-04T14:45:33.000Z",
-  "newSinceLastRefresh": 1,
-  "newJobIds": [
-    "sdny-woods-law-2027"
-  ]
+  "lastSearched": "2026-12-06T14:41:31.000Z",
+  "newSinceLastRefresh": 0,
+  "newJobIds": []
 }
