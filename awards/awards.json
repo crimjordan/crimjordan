@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "awards": [
     {
       "id": "asc-carte",
@@ -612,6 +612,23 @@
       "fit": 3,
       "added": "2026-12-05",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "aag-pgsg-paper",
+      "title": "Political Geography Graduate Student Paper Awards",
+      "org": "AAG Political Geography Specialty Group",
+      "type": "Manuscript",
+      "field": "Political geography / governance",
+      "deadline": "2026-11-15",
+      "route": "Direct submission; PGSG membership required",
+      "publication": "Publication status restriction not specified; research article rather than complete thesis or dissertation.",
+      "eligibility": "MA or PhD student and PGSG member; 7,000–11,000 words; professional meeting presentation between the previous and upcoming AAG annual meetings; no repeat student winner or concurrent AAG group award in the same calendar year.",
+      "url": "https://politicalgeography.org/awards/gsp-awards/",
+      "cycle": "2026–27 closed; next cycle watchlist",
+      "prize": "$250; honorable mentions $150",
+      "fit": 5,
+      "added": "2026-12-06",
+      "checked": "2026-12-06"
     }
   ]
 }
