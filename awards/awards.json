@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "awards": [
     {
       "id": "asc-carte",
@@ -629,6 +629,40 @@
       "fit": 5,
       "added": "2026-12-06",
       "checked": "2026-12-06"
+    },
+    {
+      "id": "aag-sam-odland",
+      "title": "John Odland Student Paper Competition",
+      "org": "AAG Spatial Analysis and Modeling Specialty Group",
+      "type": "Manuscript",
+      "field": "Spatial statistics / quantitative geography",
+      "deadline": "2026-10-15",
+      "route": "Direct submission; faculty contribution certification required",
+      "publication": "Publication status restriction not specified; selected presenters invited to submit to Geographical Analysis for peer review.",
+      "eligibility": "Active undergraduate or graduate student, no prior winner; student primary author; research primarily conducted at an accredited university; AAG registration and in-person presentation required. Extended abstract due October 15, 2026; invited entrants only: full paper (35 pages max) and faculty certification due January 4, 2027. No duplicate competition or repeat-year submission. Specialty group membership requirement not stated.",
+      "url": "https://aag-sam.github.io/awards.html",
+      "cycle": "2027 entry closed; finalists only January 4, 2027; next cycle watchlist",
+      "prize": "Cash amount not specified",
+      "fit": 5,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "aag-giss-honors",
+      "title": "GISS-SG Student Honors Paper Competition",
+      "org": "AAG Geographic Information Science and Systems Specialty Group",
+      "type": "Manuscript",
+      "field": "GIS / spatial research methods",
+      "deadline": "2026-10-22",
+      "route": "Direct submission",
+      "publication": "Publication status restriction not established",
+      "eligibility": "Current undergraduate or graduate student; GIS or GIScience research; AAG conference abstract due October 15, 2026, extended abstract due October 22; in-person oral presentation. Graduate finalists only: full paper due January 8, 2027. Membership requirement not established.",
+      "url": "https://www.aag-giss.org/blog/giss-sg-student-honors-paper-competition-abstract-deadline-october-15-2026",
+      "cycle": "2027 entry closed; next cycle watchlist",
+      "prize": "$200 finalist travel award; $500 first and $250 second",
+      "fit": 4,
+      "added": "2026-12-07",
+      "checked": "2026-12-07"
     }
   ]
 }
