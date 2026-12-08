@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "awards": [
     {
       "id": "asc-carte",
@@ -60,14 +60,14 @@
       "field": "Criminology",
       "deadline": "2027-01-31",
       "route": "Direct submission",
-      "publication": "Check publication rules",
-      "eligibility": "Submit paper and eligibility cover letter; annual meeting submission required. Confirm publication/coauthor restrictions.",
+      "publication": "Not published or accepted; prior conference presentation or acceptance disqualifies unless substantially revised",
+      "eligibility": "Current students only; student-only authorship, no faculty coauthors; submit to annual meeting and award; only one SSSP division competition per student.",
       "url": "https://www.sssp1.org/index.cfm/pageid/1705/",
       "cycle": "2027 call",
-      "prize": "Check prize details",
+      "prize": "$100, membership dues and conference registration",
       "fit": 5,
       "added": "2026-11-25",
-      "checked": "2026-11-25"
+      "checked": "2026-12-08"
     },
     {
       "id": "acjs-critical",
@@ -663,6 +663,23 @@
       "fit": 4,
       "added": "2026-12-07",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "bsa-resg-paper",
+      "title": "Race & Ethnicity Study Group Paper Prize",
+      "org": "British Sociological Association",
+      "type": "Manuscript",
+      "field": "Sociology / race / criminal justice",
+      "deadline": "2027-02-21",
+      "route": "Direct submission; BSA and study group membership required; final-year PhD applicants need status confirmation",
+      "publication": "Unpublished; under review or revision permitted",
+      "eligibility": "All career stages eligible; priority for final-year PhD students, early-career and precariously employed researchers. Original single-authored paper up to 8,000 words; race or ethnicity focus. No geographic restriction stated.",
+      "url": "https://www.britsoc.co.uk/groups/study-groups/race-ethnicity-study-group/paper-prize/",
+      "cycle": "2027 call",
+      "prize": "Books, mentoring and invitation to present in Leeds in May 2027",
+      "fit": 4,
+      "added": "2026-12-08",
+      "checked": "2026-12-08"
     }
   ]
 }
