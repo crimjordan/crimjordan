@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:41:31.000Z",
+  "lastUpdated": "2026-12-08T14:05:19.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2790,9 +2790,48 @@
       "source": "Official court hiring notice, verified December 4, 2026",
       "future": true,
       "dateAdded": "2026-12-04"
+    },
+    {
+      "id": "nilc-policy-2027",
+      "title": "Summer 2027 Policy Internship",
+      "organization": "National Immigration Law Center",
+      "category": "Justice & policing",
+      "arrangement": "Remote (location restricted)",
+      "location": "Los Angeles or Washington, DC preferred; remote in approved states only",
+      "pay": "$19/hour",
+      "deadline": "Rolling",
+      "eligibility": "Likely match",
+      "fit": 92,
+      "why": "Immigration enforcement accountability, civil liberties, policy and legal research.",
+      "details": "Full-time, minimum 10 weeks. Policy graduate students or law students in good standing; confirm criminology qualifies. Remote only in AR, AZ, CA, CO, CT, DC, GA, MD, MT, NC, NM, NY, OR, SC, TX, UT, VA, WI; Nebraska and Kansas excluded. Possible travel.",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4630611",
+      "source": "Official employer posting, verified December 8, 2026",
+      "future": false,
+      "dateAdded": "2026-12-08"
+    },
+    {
+      "id": "ca-doj-civil-rights-legal-2027",
+      "title": "Summer 2027 Civil Rights Enforcement Section Internship",
+      "organization": "California Department of Justice",
+      "category": "Justice & policing",
+      "arrangement": "In person / confirm",
+      "location": "California",
+      "pay": "Unpaid",
+      "deadline": "January 31, 2027 (priority December 13, 2026)",
+      "eligibility": "Law students only",
+      "fit": 90,
+      "why": "Civil rights enforcement, investigations and legal research.",
+      "details": "Must complete 1L or equivalent before internship begins. Minimum eight weeks, 40 hours/week. Apply by email per official notice.",
+      "url": "https://oag.ca.gov/system/files/media/prd-cres.pdf#page=1",
+      "source": "Official California DOJ notice, verified December 8, 2026",
+      "future": true,
+      "dateAdded": "2026-12-08"
     }
   ],
-  "lastSearched": "2026-12-06T14:41:31.000Z",
-  "newSinceLastRefresh": 0,
-  "newJobIds": []
+  "lastSearched": "2026-12-08T14:05:19.000Z",
+  "newSinceLastRefresh": 2,
+  "newJobIds": [
+    "nilc-policy-2027",
+    "ca-doj-civil-rights-legal-2027"
+  ]
 }
