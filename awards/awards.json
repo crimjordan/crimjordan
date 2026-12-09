@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "awards": [
     {
       "id": "asc-carte",
@@ -680,6 +680,23 @@
       "fit": 4,
       "added": "2026-12-08",
       "checked": "2026-12-08"
+    },
+    {
+      "id": "cuny-islg-justice-innovation",
+      "title": "Justice Innovation Research Competition — Wave 1",
+      "org": "CUNY Institute for State & Local Governance / MacArthur Foundation",
+      "type": "Research grant",
+      "field": "Criminal justice & quantitative research",
+      "deadline": "2027-01-29",
+      "route": "Direct application",
+      "publication": "New individual research proposal using aggregate SJC archive data; deliver manuscript, practitioner brief and presentation.",
+      "eligibility": "Completed master's degree or doctorate awarded within seven years; fewer than ten years of research experience; untenured if tenure-track; individual applicants only. No institutional employment or prior SJC affiliation required. No association membership stated.",
+      "url": "https://islg.cuny.edu/funding-opportunities#research-competition",
+      "cycle": "2027 call",
+      "prize": "Up to $25,000; additional project prizes possible",
+      "fit": 5,
+      "added": "2026-12-09",
+      "checked": "2026-12-09"
     }
   ]
 }
