@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T14:05:19.000Z",
+  "lastUpdated": "2026-12-09T14:17:45.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2828,10 +2828,7 @@
       "dateAdded": "2026-12-08"
     }
   ],
-  "lastSearched": "2026-12-08T14:05:19.000Z",
-  "newSinceLastRefresh": 2,
-  "newJobIds": [
-    "nilc-policy-2027",
-    "ca-doj-civil-rights-legal-2027"
-  ]
+  "lastSearched": "2026-12-09T14:17:45.000Z",
+  "newSinceLastRefresh": 0,
+  "newJobIds": []
 }
