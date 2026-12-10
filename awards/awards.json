@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "awards": [
     {
       "id": "asc-carte",
@@ -697,6 +697,23 @@
       "fit": 5,
       "added": "2026-12-09",
       "checked": "2026-12-09"
+    },
+    {
+      "id": "isa-wg11-student",
+      "title": "Violence & Society Best Student Paper Award",
+      "org": "International Sociological Association — WG11",
+      "type": "Manuscript",
+      "field": "Violence / criminology / sociology",
+      "deadline": "2026-10-15",
+      "route": "Direct submission; supervisor confirmation of student status required",
+      "publication": "Original unpublished work not approved for publication; sole author or student coauthors only; maximum 10,000 words",
+      "eligibility": "Master’s and PhD categories; WG11 membership confirmation required; one paper per year; presentation at ISA World Congress in Gwangju, Korea, July 4–10, 2027 required.",
+      "url": "https://www.isa-sociology.org/research-networks/working-groups/wg11-violence-and-society/student-paper-award",
+      "cycle": "2027 cycle closed; watchlist for next call",
+      "prize": "$250 toward registration or travel and certificate",
+      "fit": 4,
+      "added": "2026-12-10",
+      "checked": "2026-12-10"
     }
   ]
 }
