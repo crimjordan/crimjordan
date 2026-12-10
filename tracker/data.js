@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-09T14:17:45.000Z",
+  "lastUpdated": "2026-12-10T14:54:20.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2826,9 +2826,29 @@ window.TRACKER_DATA = {
       "source": "Official California DOJ notice, verified December 8, 2026",
       "future": true,
       "dateAdded": "2026-12-08"
+    },
+    {
+      "id": "usafacts-graduate-research-data-2027",
+      "title": "Graduate Research & Data Analyst Intern",
+      "organization": "USAFacts",
+      "category": "Research & data",
+      "arrangement": "Hybrid",
+      "location": "Bellevue, WA",
+      "pay": "$33/hour; housing support and $1,000 travel reimbursement for relocating interns",
+      "deadline": "Not stated",
+      "eligibility": "Strong match",
+      "fit": 96,
+      "why": "Applied quantitative research using government datasets, reproducible analysis in R/Python/SQL, and policy communication.",
+      "details": "Full-time, minimum 10 weeks, flexible May–September 2027; onsite Tuesday–Thursday. Master's students in quantitative or related social science fields eligible; confirm eligibility if enrolled in a PhD rather than a master's program.",
+      "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+      "source": "Official USAFacts posting, verified December 10, 2026",
+      "future": false,
+      "dateAdded": "2026-12-10"
     }
   ],
-  "lastSearched": "2026-12-09T14:17:45.000Z",
-  "newSinceLastRefresh": 0,
-  "newJobIds": []
+  "lastSearched": "2026-12-10T14:54:20.000Z",
+  "newSinceLastRefresh": 1,
+  "newJobIds": [
+    "usafacts-graduate-research-data-2027"
+  ]
 };
