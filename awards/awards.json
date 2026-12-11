@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "awards": [
     {
       "id": "asc-carte",
@@ -714,6 +714,40 @@
       "fit": 4,
       "added": "2026-12-10",
       "checked": "2026-12-10"
+    },
+    {
+      "id": "wsc-miki-paper",
+      "title": "Miki Vohryzek-Bolden Student Paper Competition",
+      "org": "Western Society of Criminology",
+      "type": "Manuscript",
+      "field": "Criminology / criminal justice",
+      "deadline": "2026-09-25",
+      "route": "Direct submission",
+      "publication": "Completed student-only paper, no faculty assistance or coauthorship; maximum 30 pages; prior publication restriction not stated in call.",
+      "eligibility": "Full- or part-time undergraduate or graduate students in any major; criminology, criminal justice or criminal law and society topic; conference attendance required for cash stipend; membership requirement not explicitly stated for submission.",
+      "url": "https://westerncriminology.org/students-and-the-wsc/",
+      "cycle": "2027 conference cycle closed; watchlist for next call",
+      "prize": "$125–$250 first place depending on authorship; conference fee reimbursement less dues; travel-related stipend",
+      "fit": 5,
+      "added": "2026-12-11",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "asa-sta-paper",
+      "title": "STA Student Paper Competition",
+      "org": "American Statistical Association — Section on Text Analysis",
+      "type": "Manuscript",
+      "field": "Text analysis / computational social research",
+      "deadline": "2026-11-15",
+      "route": "Direct submission; advisor verification letter required",
+      "publication": "Completed journal-ready manuscript, first-authored by student; under review permitted, already published in journal or proceedings prohibited; maximum 30 pages.",
+      "eligibility": "Full-time student on or after September 1, 2026; STA membership; no more than two ASA section submissions; winners must register and present at JSM 2027.",
+      "url": "https://community.amstat.org/statextanalysissection/award",
+      "cycle": "2027 cycle closed; watchlist for next call",
+      "prize": "Anticipated $500 and partial JSM attendance support",
+      "fit": 4,
+      "added": "2026-12-11",
+      "checked": "2026-12-11"
     }
   ]
 }
