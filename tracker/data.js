@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-10T14:54:20.000Z",
+  "lastUpdated": "2026-12-11T14:12:50.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2846,9 +2846,7 @@ window.TRACKER_DATA = {
       "dateAdded": "2026-12-10"
     }
   ],
-  "lastSearched": "2026-12-10T14:54:20.000Z",
-  "newSinceLastRefresh": 1,
-  "newJobIds": [
-    "usafacts-graduate-research-data-2027"
-  ]
+  "lastSearched": "2026-12-11T14:12:50.000Z",
+  "newSinceLastRefresh": 0,
+  "newJobIds": []
 };
