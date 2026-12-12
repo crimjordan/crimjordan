@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T14:12:50.000Z",
+  "lastUpdated": "2026-12-12T14:24:14.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2844,9 +2844,29 @@
       "source": "Official USAFacts posting, verified December 10, 2026",
       "future": false,
       "dateAdded": "2026-12-10"
+    },
+    {
+      "id": "nyc-doi-legal-2027",
+      "title": "Summer 2027 Legal Internship",
+      "organization": "New York City Department of Investigation",
+      "category": "Future JD watchlist",
+      "arrangement": "In person / confirm",
+      "location": "New York, NY",
+      "pay": "Not stated",
+      "deadline": "Not specified; registration open",
+      "eligibility": "Law students only",
+      "fit": 89,
+      "why": "Municipal oversight, government integrity and investigative legal experience.",
+      "details": "Summer 2027 legal registration is open; actively enrolled law students only. Program lasts 9–12 weeks, up to 35 hours weekly; minimum GPA 3.0 and background investigation. Nonlegal investigative and data analyst tracks open January 2027.",
+      "url": "https://www.nyc.gov/site/doi/about/internships.page",
+      "source": "Official NYC DOI internship page, verified December 12, 2026",
+      "future": true,
+      "dateAdded": "2026-12-12"
     }
   ],
-  "lastSearched": "2026-12-11T14:12:50.000Z",
-  "newSinceLastRefresh": 0,
-  "newJobIds": []
+  "lastSearched": "2026-12-12T14:24:14.000Z",
+  "newSinceLastRefresh": 1,
+  "newJobIds": [
+    "nyc-doi-legal-2027"
+  ]
 }
