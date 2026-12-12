@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "awards": [
     {
       "id": "asc-carte",
@@ -262,16 +262,16 @@
       "org": "ACJS — International Section",
       "type": "Manuscript",
       "field": "Comparative criminology",
-      "deadline": null,
+      "deadline": "2026-11-01",
       "route": "Direct submission",
-      "publication": "Check publication rules",
-      "eligibility": "Comparative/international criminal justice; sole student author; section membership. Prior deadline November 1, 2026.",
-      "url": "https://www.acjs.org/international/",
-      "cycle": "Watchlist",
+      "publication": "Sole student author; no faculty coauthors; publication status not specified.",
+      "eligibility": "Undergraduate or graduate student; comparative/international justice topic; current International Section membership; faculty advisor contact for status verification; .doc submission.",
+      "url": "https://www.acjs.org/acjs-section-awards/",
+      "cycle": "2027 conference cycle closed; watchlist",
       "prize": "$200 last cycle",
       "fit": 5,
       "added": "2026-11-25",
-      "checked": "2026-11-25"
+      "checked": "2026-12-12"
     },
     {
       "id": "acjs-policing",
@@ -279,16 +279,16 @@
       "org": "ACJS — Police Section",
       "type": "Scholarship honor",
       "field": "Policing & justice",
-      "deadline": null,
-      "route": "Nomination — verify self",
+      "deadline": "2026-10-16",
+      "route": "Self-nomination allowed; nominator must be Police Section member",
       "publication": "Portfolio / CV",
-      "eligibility": "Current student in related field; prior deadline October 16, 2026; check nomination materials.",
-      "url": "https://www.acjs.org/police/",
-      "cycle": "Watchlist",
+      "eligibility": "Current student before degree conferral; academic excellence and policing interest; transcript, recommendations, personal statement and CV; nominees requested to join section.",
+      "url": "https://www.acjs.org/acjs-section-awards/",
+      "cycle": "2027 conference cycle closed; watchlist",
       "prize": "Recognition",
       "fit": 5,
       "added": "2026-11-25",
-      "checked": "2026-11-25"
+      "checked": "2026-12-12"
     },
     {
       "id": "uaa-young",
@@ -748,6 +748,57 @@
       "fit": 4,
       "added": "2026-12-11",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "acjs-juvenile-paper",
+      "title": "Juvenile Justice and Delinquency Student Paper Competition",
+      "org": "ACJS — Juvenile Justice and Delinquency Section",
+      "type": "Manuscript",
+      "field": "Juvenile justice",
+      "deadline": "2027-01-15",
+      "route": "Direct submission",
+      "publication": "15–20 pages, double-spaced; publication and coauthorship restrictions not stated.",
+      "eligibility": "Current full- or part-time master's or doctoral student; juvenile justice contribution; presentation at 2027 or 2028 annual meeting required; membership requirement not stated.",
+      "url": "https://www.acjs.org/acjs-section-awards/",
+      "cycle": "2027 call",
+      "prize": "Monetary award and plaque; amount not stated",
+      "fit": 4,
+      "added": "2026-12-12",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "acjs-aca-research",
+      "title": "ACA-ACJS Student Research Award",
+      "org": "ACJS — Corrections Section / American Correctional Association",
+      "type": "Research award",
+      "field": "Corrections",
+      "deadline": "2026-12-18",
+      "route": "Direct submission; prior conference abstract required",
+      "publication": "Sole-authored paper expected; prior publication restriction not stated.",
+      "eligibility": "Enrolled student; corrections topic; conference abstract submitted by October 9, 2026; 8–10 minute video with slides. Call inconsistently names 2026 meeting despite 2027 award; confirm presentation year with organizer.",
+      "url": "https://www.acjs.org/acjs-section-awards/",
+      "cycle": "2027 call; restricted to prior abstract submitters",
+      "prize": "$500 / $300 / $200; first place includes travel and publication opportunities",
+      "fit": 3,
+      "added": "2026-12-12",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "acjs-victimology-grad",
+      "title": "Outstanding Graduate Student Award",
+      "org": "ACJS — Victimology Section",
+      "type": "Scholarship honor",
+      "field": "Victimology",
+      "deadline": "2026-10-15",
+      "route": "Faculty nomination required",
+      "publication": "CV and supporting statement up to 1,000 words; scholarship or other victimology contributions.",
+      "eligibility": "Current or within past year graduate student in accredited criminology, criminal justice or related program; faculty nomination; membership requirement not stated for this award.",
+      "url": "https://www.acjs.org/acjs-section-awards/",
+      "cycle": "2027 conference cycle closed; watchlist",
+      "prize": "$150 and plaque",
+      "fit": 4,
+      "added": "2026-12-12",
+      "checked": "2026-12-12"
     }
   ]
 }
