@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "awards": [
     {
       "id": "asc-carte",
@@ -799,6 +799,23 @@
       "fit": 4,
       "added": "2026-12-12",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "brian-barry-political-science",
+      "title": "Brian Barry Prize in Political Science",
+      "org": "British Academy / Cambridge University Press / British Journal of Political Science",
+      "type": "Manuscript",
+      "field": "Political science / democratic governance / political theory",
+      "deadline": "2027-02-28",
+      "route": "Direct submission; online form and anonymised PDF by email; no membership requirement stated",
+      "publication": "Unpublished and not under consideration elsewhere",
+      "eligibility": "Anyone holding a first degree; essay 8,000–10,000 words including references, abstract up to 100 words. Excludes specified British Academy, Cambridge University Press and journal personnel; previous winners ineligible. No geographic restriction stated; coauthorship rules not specified on call. Deadline 23:59 GMT.",
+      "url": "https://www.cambridge.org/core/journals/british-journal-of-political-science/announcements/prizes-and-awards/the-brian-barry-prize-in-political-science",
+      "cycle": "2027 call",
+      "prize": "£1,500 and publication in British Journal of Political Science",
+      "fit": 5,
+      "added": "2026-12-14",
+      "checked": "2026-12-14"
     }
   ]
 }
