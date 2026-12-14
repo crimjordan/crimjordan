@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:47:00.000Z",
+  "lastUpdated": "2026-12-14T14:10:07.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2862,9 +2862,29 @@
       "source": "Official NYC DOI internship page, verified December 12, 2026",
       "future": true,
       "dateAdded": "2026-12-12"
+    },
+    {
+      "id": "doj-ojp-smart-legal-2027",
+      "title": "Summer 2027 Law Student Volunteer — SMART Office",
+      "organization": "U.S. Department of Justice, Office of Justice Programs",
+      "category": "Justice & policing",
+      "arrangement": "In person / part-time",
+      "location": "Washington, DC",
+      "pay": "Unpaid",
+      "deadline": "February 16, 2027",
+      "eligibility": "Law students only; at least one semester completed; U.S. citizenship",
+      "fit": 89,
+      "why": "Comparative criminal justice statutes, registration policy, legal research and database development.",
+      "details": "12 hours per week for 10 consecutive weeks; two positions. No remote option. Apply by email with resume, cover letter and law school transcript.",
+      "url": "https://www.justice.gov/legal-careers/job/law-student-volunteer-office-justice-programs-office-sex-offender-sentencing-1",
+      "source": "Official DOJ posting updated December 8, 2026; verified December 14, 2026",
+      "future": true,
+      "dateAdded": "2026-12-14"
     }
   ],
-  "lastSearched": "2026-12-13T14:47:00.000Z",
-  "newSinceLastRefresh": 0,
-  "newJobIds": []
+  "lastSearched": "2026-12-14T14:10:07.000Z",
+  "newSinceLastRefresh": 1,
+  "newJobIds": [
+    "doj-ojp-smart-legal-2027"
+  ]
 }
