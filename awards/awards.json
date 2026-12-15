@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "awards": [
     {
       "id": "asc-carte",
@@ -816,6 +816,23 @@
       "fit": 5,
       "added": "2026-12-14",
       "checked": "2026-12-14"
+    },
+    {
+      "id": "apsa-law-courts-grad",
+      "title": "Law and Courts Best Graduate Student Paper",
+      "org": "American Political Science Association — Law and Courts Section",
+      "type": "Student paper",
+      "field": "Law and courts / comparative justice / political science",
+      "deadline": "2027-03-01",
+      "route": "Self-nomination or faculty nomination; contact award committee chair",
+      "publication": "Seminar, conference or journal-intended papers eligible; thesis and dissertation excluded. Published or under-review status not expressly addressed.",
+      "eligibility": "Written within 12 months preceding deadline by full-time graduate student; all coauthors must have been full-time graduate students when written. Membership and geographic restrictions not stated.",
+      "url": "https://apsanet.org/membership/organized-sections/section2/",
+      "cycle": "2027 call",
+      "prize": "Not stated",
+      "fit": 4,
+      "added": "2026-12-15",
+      "checked": "2026-12-15"
     }
   ]
 }
