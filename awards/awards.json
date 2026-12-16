@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awards": [
     {
       "id": "asc-carte",
@@ -148,7 +148,7 @@
       "publication": "Not accepted for publication",
       "eligibility": "Student first author; ASA student and TSIG membership; complete paper, CV, cover letter and advisor letter. Transportation statistics focus.",
       "url": "https://stattrak.amstat.org/2026/11/02/transportation-statistics-paper-competition/",
-      "cycle": "2027 call",
+      "cycle": "2027 entry deadline passed; watchlist for next call",
       "prize": "$300–$1,500",
       "fit": 3,
       "added": "2026-11-25",
@@ -488,7 +488,7 @@
       "publication": "Unpublished; accepted within three years allowed",
       "eligibility": "Must already be accepted into RC07 congress program; graduate student authors only, no PhD holders or faculty advisor coauthors; 8,000 words plus abstract; ISA and RC07 membership required at award.",
       "url": "https://www.isarc07.org/post/2027-competition-for-best-graduate-student-paper-award",
-      "cycle": "2027 call",
+      "cycle": "2027 entry deadline passed; watchlist for next call",
       "prize": "$1,200",
       "fit": 3,
       "added": "2026-11-26",
@@ -833,6 +833,40 @@
       "fit": 4,
       "added": "2026-12-15",
       "checked": "2026-12-15"
+    },
+    {
+      "id": "apsa-state-politics-grad",
+      "title": "Best Graduate Student Paper Award",
+      "org": "American Political Science Association — State Politics and Policy Section",
+      "type": "Student paper",
+      "field": "State politics / public policy / governance",
+      "deadline": "2027-02-12",
+      "route": "Nomination; self-nomination and nominator requirements not specified",
+      "publication": "Publication status not specified; must have been presented at a professional meeting in 2026",
+      "eligibility": "Paper on state politics and policy written exclusively by graduate students; membership and geographic restrictions not stated.",
+      "url": "https://apsanet.org/membership/organized-sections/section22/",
+      "cycle": "2027 call; prior presentation required",
+      "prize": "Not stated",
+      "fit": 4,
+      "added": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "acjs-drugs-alcohol-paper",
+      "title": "Drugs and Alcohol Research Section Student Paper Competition",
+      "org": "Academy of Criminal Justice Sciences — Drugs and Alcohol Research Section",
+      "type": "Student paper",
+      "field": "Criminology / drugs and alcohol",
+      "deadline": "2026-11-13",
+      "route": "Direct submission by email; ACJS and section membership required",
+      "publication": "Not already accepted for publication at deadline",
+      "eligibility": "Student in criminology, criminal justice or allied discipline; student first author and primary contributor if coauthored; double spaced, 12-point Times New Roman.",
+      "url": "https://www.acjs.org/acjs-section-awards/",
+      "cycle": "2027 conference cycle closed; watchlist",
+      "prize": "$300 and following year's section dues",
+      "fit": 4,
+      "added": "2026-12-16",
+      "checked": "2026-12-16"
     }
   ]
 }
