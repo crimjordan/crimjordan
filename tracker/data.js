@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-16T14:52:39.000Z",
+  "lastUpdated": "2026-12-18T14:03:49.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2898,11 +2898,48 @@ window.TRACKER_DATA = {
       "source": "Official FIRE application verified December 16, 2026",
       "future": false,
       "dateAdded": "2026-12-16"
+    },
+    {
+      "id": "ijm-iled-summer-2027",
+      "title": "Investigations & Law Enforcement Development Intern - Summer 2027",
+      "organization": "International Justice Mission",
+      "category": "Justice & policing",
+      "arrangement": "Remote / hybrid",
+      "location": "United States / Washington, DC area",
+      "pay": "Monthly volunteer stipend; amount not stated",
+      "deadline": "January 10, 2027",
+      "eligibility": "Check requirements",
+      "fit": 92,
+      "why": "Law enforcement training, project monitoring and international justice system development.",
+      "details": "June 7–August 6, 2027; 20–40 hours/week. Minimum two years undergraduate study, prior internship or leadership experience; Christian faith and statement of faith required. Remote for non-local candidates.",
+      "url": "https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/United-States---Remote/Investigations---Law-Enforcement-Development-Intern---Summer-2027_R-02749",
+      "source": "Employer listing and current Simplify listing verified December 18, 2026",
+      "future": false,
+      "dateAdded": "2026-12-18"
+    },
+    {
+      "id": "pgpf-fiscal-2027",
+      "title": "2027 Fiscal Internship Program",
+      "organization": "Peter G. Peterson Foundation",
+      "category": "Public policy & government",
+      "arrangement": "In person / hybrid",
+      "location": "Washington, DC",
+      "pay": "$7,700 stipend",
+      "deadline": "January 24, 2027",
+      "eligibility": "Check requirements",
+      "fit": 78,
+      "why": "Applied public policy and quantitative research at think tanks.",
+      "details": "June 1–August 6, 2027. Master's students eligible with two relevant courses; PhD candidates and students graduating May 2027 excluded. Housing not provided.",
+      "url": "https://www.pgpf.org/programs-and-projects/engaging-young-americans/fiscal-internship/",
+      "source": "Official program verified December 18, 2026",
+      "future": false,
+      "dateAdded": "2026-12-18"
     }
   ],
-  "lastSearched": "2026-12-16T14:52:39.000Z",
-  "newSinceLastRefresh": 1,
+  "lastSearched": "2026-12-18T14:03:49.000Z",
+  "newSinceLastRefresh": 2,
   "newJobIds": [
-    "fire-graduate-research-2027"
+    "ijm-iled-summer-2027",
+    "pgpf-fiscal-2027"
   ]
 };
