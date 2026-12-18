@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "awards": [
     {
       "id": "asc-carte",
@@ -884,6 +884,74 @@
       "fit": 3,
       "added": "2026-12-17",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "wssa-grad-paper",
+      "title": "Graduate Student Paper Competition",
+      "org": "Western Social Science Association",
+      "type": "Manuscript",
+      "field": "Social science / criminology",
+      "deadline": "2027-01-31",
+      "route": "Direct submission via conference portal; section approval required",
+      "publication": "Publication and coauthorship restrictions not stated on award page; consult application form.",
+      "eligibility": "Graduate students; submit conference abstract by January 15, 2027; section approval before competition submission. Membership rules not stated.",
+      "url": "https://www.wssaconference.com/competitions-awards",
+      "cycle": "2027 call; portal status unverified",
+      "prize": "Not stated",
+      "fit": 5,
+      "added": "2026-12-18",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "wssa-wicks",
+      "title": "John Wicks Dissertation Paper Award",
+      "org": "Western Social Science Association",
+      "type": "Dissertation",
+      "field": "Social science / criminology",
+      "deadline": "2027-01-31",
+      "route": "Direct submission; conference section selection required",
+      "publication": "Sole-authored paper based on dissertation, not dissertation itself; prior publication rules not stated.",
+      "eligibility": "Student author; dissertation in progress or completed before January 15, 2027; abstract due January 15; conference presentation selection required. Membership rules not stated.",
+      "url": "https://www.wssaconference.com/competitions-awards",
+      "cycle": "2027 call; portal status unverified",
+      "prize": "$250, certificate and registration reimbursement",
+      "fit": 5,
+      "added": "2026-12-18",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "wssa-cayer",
+      "title": "N. Joseph Cayer Public Administration Best Student Paper Award",
+      "org": "Western Social Science Association",
+      "type": "Manuscript",
+      "field": "Public administration / governance",
+      "deadline": "2027-02-07",
+      "route": "Direct submission; abstract through conference portal, paper by email",
+      "publication": "Publication and coauthorship restrictions not stated.",
+      "eligibility": "Graduate or undergraduate student; abstract to Public Administration section by January 15, 2027; presentation in that section required. Membership rules not stated.",
+      "url": "https://www.wssaconference.com/competitions-awards",
+      "cycle": "2027 call; portal status unverified",
+      "prize": "Not stated",
+      "fit": 4,
+      "added": "2026-12-18",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "wrsa-tiebout",
+      "title": "Charles M. Tiebout Prize in Regional Science",
+      "org": "Western Regional Science Association",
+      "type": "Manuscript",
+      "field": "Quantitative geography / regional science",
+      "deadline": "2026-10-31",
+      "route": "Direct submission; advisor verification letter required for faculty coauthorship",
+      "publication": "Maximum 50 pages; one entry per author; prior publication restrictions not stated.",
+      "eligibility": "Full-time graduate student at accredited institution, current or completed studies in 2026–27 academic year; student primary author and principal contributor; winner must present at conference. Membership rules not stated.",
+      "url": "https://www.wrsaonline.org/newsite/call-for-tiebout-submissions/",
+      "cycle": "2027 cycle closed; watchlist; official page contains stray conflicting October 30 text alongside October 31 extension",
+      "prize": "$1,500",
+      "fit": 4,
+      "added": "2026-12-18",
+      "checked": "2026-12-18"
     }
   ]
 }
