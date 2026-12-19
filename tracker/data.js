@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-18T14:03:49.000Z",
+  "lastUpdated": "2026-12-19T14:33:23.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2677,7 +2677,7 @@ window.TRACKER_DATA = {
       "eligibility": "Graduate students eligible; current enrollment required",
       "fit": 96,
       "why": "Federal policy analysis on decriminalization, decarceration, democracy and civil rights; research and policy writing.",
-      "details": "June 7, 2027 start; minimum 10 consecutive weeks; 40 hours/week. Local remote based in DC with occasional in-person activities. Verify graduation-date eligibility if finishing May 2027.",
+      "details": "June 7, 2027 start; minimum 10 consecutive weeks; 40 hours/week. Local remote based in DC with occasional in-person activities. Verify graduation-date eligibility if finishing May 2027. Application deadline passed December 18, 2026.",
       "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950751002",
       "source": "Official SPLC Greenhouse posting verified December 15, 2026",
       "future": false,
@@ -2695,7 +2695,7 @@ window.TRACKER_DATA = {
       "eligibility": "Graduate students in relevant social science fields eligible; enrollment required",
       "fit": 91,
       "why": "Research on extremist violence, radicalization, hate prevention and community harms.",
-      "details": "June 7, 2027 start; minimum 10 consecutive weeks; 40 hours/week. Research and develop prevention resources for SPLC Intelligence Project. Verify graduation-date eligibility if finishing May 2027.",
+      "details": "June 7, 2027 start; minimum 10 consecutive weeks; 40 hours/week. Research and develop prevention resources for SPLC Intelligence Project. Verify graduation-date eligibility if finishing May 2027. Application deadline passed December 18, 2026.",
       "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950825002",
       "source": "Official SPLC Greenhouse posting verified December 15, 2026",
       "future": false,
@@ -2934,12 +2934,29 @@ window.TRACKER_DATA = {
       "source": "Official program verified December 18, 2026",
       "future": false,
       "dateAdded": "2026-12-18"
+    },
+    {
+      "id": "ijm-policy-advocacy-2027",
+      "title": "Policy & Advocacy Intern - Summer 2027",
+      "organization": "International Justice Mission",
+      "category": "Public policy & research",
+      "arrangement": "Hybrid / in person",
+      "location": "Washington, DC area / Virginia",
+      "pay": "Monthly volunteer stipend; amount not stated",
+      "deadline": "January 10, 2027",
+      "eligibility": "Check requirements",
+      "fit": 88,
+      "why": "Policy research, congressional engagement and advocacy concerning international justice and trafficking.",
+      "details": "June 7–August 6, 2027; 30–40 hours/week; onsite Tuesdays and Thursdays if hybrid. At least two years of undergraduate study and prior internship or leadership experience required. Christian faith and statement of faith required.",
+      "url": "https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/Virginia---Hybrid/Policy---Advocacy-Intern---Summer-2027_R-02754",
+      "source": "Employer indexed posting checked December 19, 2026; direct page not readable",
+      "future": false,
+      "dateAdded": "2026-12-19"
     }
   ],
-  "lastSearched": "2026-12-18T14:03:49.000Z",
-  "newSinceLastRefresh": 2,
+  "lastSearched": "2026-12-19T14:33:23.000Z",
+  "newSinceLastRefresh": 1,
   "newJobIds": [
-    "ijm-iled-summer-2027",
-    "pgpf-fiscal-2027"
+    "ijm-policy-advocacy-2027"
   ]
 };
