@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "awards": [
     {
       "id": "asc-carte",
@@ -777,7 +777,7 @@
       "publication": "Sole-authored paper expected; prior publication restriction not stated.",
       "eligibility": "Enrolled student; corrections topic; conference abstract submitted by October 9, 2026; 8–10 minute video with slides. Call inconsistently names 2026 meeting despite 2027 award; confirm presentation year with organizer.",
       "url": "https://www.acjs.org/acjs-section-awards/",
-      "cycle": "2027 call; restricted to prior abstract submitters",
+      "cycle": "2027 entry deadline passed; watchlist for next call",
       "prize": "$500 / $300 / $200; first place includes travel and publication opportunities",
       "fit": 3,
       "added": "2026-12-12",
@@ -952,6 +952,74 @@
       "fit": 4,
       "added": "2026-12-18",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "crs-cedric-smith",
+      "title": "Cedric Smith Prize",
+      "org": "Conflict Research Society",
+      "type": "Student paper prize",
+      "field": "Conflict, violence, security and comparative justice",
+      "deadline": "2027-01-08",
+      "route": "Direct email submission; no nomination required",
+      "publication": "Single-author paper or dissertation chapter, maximum 14,000 words; prior publication rules unspecified",
+      "eligibility": "Current graduate students or PhD passed on or after 2026-09-01; CRS membership or prior CRS conference attendance; commitment to attend Leeds conference in September 2027. No nationality restriction stated.",
+      "url": "https://conflictresearchsociety.org/cedric-smith-prize/",
+      "cycle": "2027 call",
+      "prize": "£250 plus £250 conference support",
+      "fit": 4,
+      "added": "2026-12-19",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "wapor-turner",
+      "title": "Naomi C. Turner Prize",
+      "org": "World Association for Public Opinion Research",
+      "type": "Conference paper award",
+      "field": "Public opinion and survey research",
+      "deadline": "2027-05-01",
+      "route": "Direct submission after abstract acceptance; abstract due 2027-02-28; in-person Paris conference July 19–22",
+      "publication": "Approximately 15–25 pages; anonymized manuscript; one prize per paper; prior publication rules unspecified",
+      "eligibility": "All authors must be students. Membership requirement not specified in conference call; no nationality restriction stated.",
+      "url": "https://wapor.org/events/annual-conference/current-conference/available-paper-awards/",
+      "cycle": "2027 call; abstract prerequisite",
+      "prize": "$1,000",
+      "fit": 4,
+      "added": "2026-12-19",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "wapor-tocqueville",
+      "title": "Alexis de Tocqueville Award",
+      "org": "World Association for Public Opinion Research",
+      "type": "Conference paper award",
+      "field": "Democracy and public opinion",
+      "deadline": "2027-05-01",
+      "route": "Direct submission after abstract acceptance; abstract due 2027-02-28; in-person Paris conference July 19–22",
+      "publication": "Approximately 15–25 pages; anonymized manuscript; one prize per paper; prior publication rules unspecified",
+      "eligibility": "Paper must address democracy and public opinion; no career-stage restriction stated. Membership requirement not specified in conference call; no nationality restriction stated.",
+      "url": "https://wapor.org/events/annual-conference/current-conference/available-paper-awards/",
+      "cycle": "2027 call; abstract prerequisite",
+      "prize": "$500",
+      "fit": 5,
+      "added": "2026-12-19",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "wapor-harkness",
+      "title": "Janet A. Harkness Student Paper Award",
+      "org": "World Association for Public Opinion Research",
+      "type": "Conference paper award",
+      "field": "Cross-national survey methods and public opinion",
+      "deadline": "2027-05-01",
+      "route": "Direct submission after abstract acceptance; abstract due 2027-02-28; in-person Paris conference July 19–22",
+      "publication": "Approximately 15–25 pages; anonymized manuscript; one prize per paper; prior publication rules unspecified",
+      "eligibility": "Student award; research must concern multinational, multiregional or multicultural surveys; all coauthors must meet applicable eligibility. Membership requirement not specified in conference call; no nationality restriction stated.",
+      "url": "https://wapor.org/events/annual-conference/current-conference/available-paper-awards/",
+      "cycle": "2027 call; abstract prerequisite",
+      "prize": "$750 plus registration waiver",
+      "fit": 4,
+      "added": "2026-12-19",
+      "checked": "2026-12-19"
     }
   ]
 }
