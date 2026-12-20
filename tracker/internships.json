@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:33:23.000Z",
+  "lastUpdated": "2026-12-20T14:05:17.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2952,11 +2952,29 @@
       "source": "Employer indexed posting checked December 19, 2026; direct page not readable",
       "future": false,
       "dateAdded": "2026-12-19"
+    },
+    {
+      "id": "ijm-merl-summer-2027",
+      "title": "Monitoring, Evaluation, Research & Learning Intern - Summer 2027",
+      "organization": "International Justice Mission",
+      "category": "Research & data",
+      "arrangement": "Hybrid / in person",
+      "location": "Washington, DC area",
+      "pay": "Monthly volunteer stipend; amount not stated",
+      "deadline": "January 10, 2027",
+      "eligibility": "Check requirements",
+      "fit": 94,
+      "why": "Evaluation research and analysis of protection metrics for international justice system strengthening programs.",
+      "details": "June 7–August 6, 2027; 25–40 hours/week; onsite Tuesdays and Thursdays if hybrid. Minimum two years undergraduate study and prior internship or leadership experience. Christian faith and statement of faith required.",
+      "url": "https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/District-of-Columbia---Hybrid/Monitoring--Evaluation--Research---Learning-Intern---Summer-2027_R-02800",
+      "source": "Notify posting dated December 18, checked December 20, 2026; direct employer page not readable",
+      "future": false,
+      "dateAdded": "2026-12-20"
     }
   ],
-  "lastSearched": "2026-12-19T14:33:23.000Z",
+  "lastSearched": "2026-12-20T14:05:17.000Z",
   "newSinceLastRefresh": 1,
   "newJobIds": [
-    "ijm-policy-advocacy-2027"
+    "ijm-merl-summer-2027"
   ]
 }
