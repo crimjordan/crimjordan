@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "awards": [
     {
       "id": "asc-carte",
@@ -522,7 +522,7 @@
       "publication": "Check publication rules",
       "eligibility": "Graduate enrollment at nomination and meeting; accepted ACJS paper and attendance required; student-only authors; no membership or faculty recommendation required.",
       "url": "https://www.acjs.org/acjs-academy-awards-2027/",
-      "cycle": "2027 call",
+      "cycle": "2027 entry deadline passed; watchlist for next call",
       "prize": "$600 travel funding",
       "fit": 5,
       "added": "2026-11-27",
@@ -539,7 +539,7 @@
       "publication": "Check publication rules",
       "eligibility": "Enrolled student authors only; student-panel abstract submitted by conference deadline; present at meeting and submit slides plus 10–15 minute video; membership not required at application.",
       "url": "https://www.acjs.org/acjs-academy-awards-2027/",
-      "cycle": "2027 call",
+      "cycle": "2027 entry deadline passed; watchlist for next call",
       "prize": "$200–$500",
       "fit": 5,
       "added": "2026-11-27",
@@ -556,7 +556,7 @@
       "publication": "Poster / research",
       "eligibility": "Enrolled student authors only; poster abstract submitted by conference deadline; display at meeting and submit 3–5 minute video; membership not required at application.",
       "url": "https://www.acjs.org/acjs-academy-awards-2027/",
-      "cycle": "2027 call",
+      "cycle": "2027 entry deadline passed; watchlist for next call",
       "prize": "$200–$500",
       "fit": 4,
       "added": "2026-11-27",
@@ -1020,6 +1020,40 @@
       "fit": 4,
       "added": "2026-12-19",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "asa-social-psych-paper",
+      "title": "Graduate Student Paper Award",
+      "org": "American Sociological Association — Social Psychology Section",
+      "type": "Student paper",
+      "field": "Sociology / social psychology",
+      "deadline": "2027-03-15",
+      "route": "Self-nomination; PDF by email; no nomination letter required",
+      "publication": "Article-length empirical or theoretical paper; prior publication restriction not stated",
+      "eligibility": "All authors must be graduate students and section members at nomination",
+      "url": "https://www.socialpsychologyasasection.com/section-award-calls.html",
+      "cycle": "2027 call",
+      "prize": "$500 shared among coauthors",
+      "fit": 4,
+      "added": "2026-12-20",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "asa-social-psych-investigator",
+      "title": "Graduate Student Investigator Award",
+      "org": "American Sociological Association — Social Psychology Section",
+      "type": "Research grant",
+      "field": "Sociology / social psychology",
+      "deadline": "2027-03-01",
+      "route": "Direct application with supporting faculty reference (not nomination)",
+      "publication": "Proposed dissertation, thesis or other publishable research; proposal up to eight double-spaced pages excluding references, figures, tables and appendices",
+      "eligibility": "Current graduate student and section member; budget and CV required; co-investigator rules not stated",
+      "url": "https://www.socialpsychologyasasection.com/section-award-calls.html",
+      "cycle": "2027 call",
+      "prize": "Up to $2,000",
+      "fit": 4,
+      "added": "2026-12-20",
+      "checked": "2026-12-20"
     }
   ]
 }
