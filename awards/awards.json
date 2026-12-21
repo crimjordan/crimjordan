@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "awards": [
     {
       "id": "asc-carte",
@@ -1054,6 +1054,74 @@
       "fit": 4,
       "added": "2026-12-20",
       "checked": "2026-12-20"
+    },
+    {
+      "id": "rss-population-paper",
+      "title": "Student and Early Career Paper Competition",
+      "org": "Rural Sociological Society — Population Research Interest Group",
+      "type": "Student paper",
+      "field": "Rural sociology / population / demographic methods",
+      "deadline": "2027-03-01",
+      "route": "Direct email submission; abstract for 2027 RSS meeting or prior presentation at 2026 meeting; winner must attend 2027 meeting",
+      "publication": "20–30 double-spaced pages; Word file; prior publication restrictions unspecified",
+      "eligibility": "Undergraduate or graduate students and early-career researchers within five years of terminal degree; student lead author for coauthored papers; tenured faculty and nonacademic researchers excluded; membership not stated",
+      "url": "https://ruralsociology.org/wp-content/uploads/2026/11/2027-Pop-Rig-Student-and-Early-Career-Paper-Competition.pdf",
+      "cycle": "2027 call; conference prerequisite",
+      "prize": "$150 and complimentary conference registration",
+      "fit": 3,
+      "added": "2026-12-21",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "apsa-democracy-article",
+      "title": "Best Article Award",
+      "org": "American Political Science Association — Democracy and Autocracy",
+      "type": "Published article",
+      "field": "Democracy / autocracy / regime change",
+      "deadline": "2027-03-15",
+      "route": "Self-nomination or nomination; email article to each committee member",
+      "publication": "Published in 2026; solo or coauthored",
+      "eligibility": "Article must directly address democracy, autocracy or regime change; career-stage and membership restrictions not stated",
+      "url": "https://apsanet.org/membership/organized-sections/section35/",
+      "cycle": "2027 call",
+      "prize": "Not stated",
+      "fit": 5,
+      "added": "2026-12-21",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "apsa-democracy-paper",
+      "title": "Best Paper Award",
+      "org": "American Political Science Association — Democracy and Autocracy",
+      "type": "Conference paper award",
+      "field": "Comparative democracy / autocracy",
+      "deadline": "2027-03-15",
+      "route": "Self-submission or nomination by panel chair or discussant",
+      "publication": "Paper presented at 2026 APSA convention; prior publication and coauthorship restrictions unspecified",
+      "eligibility": "Comparative study of democracy, autocracy or regime change; prior APSA presentation required; membership and career-stage restrictions not stated",
+      "url": "https://apsanet.org/membership/organized-sections/section35/",
+      "cycle": "2027 call; prior presentation required",
+      "prize": "Not stated",
+      "fit": 4,
+      "added": "2026-12-21",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "apsa-juan-linz",
+      "title": "Juan Linz Best Dissertation Award",
+      "org": "American Political Science Association — Democracy and Autocracy",
+      "type": "Dissertation award",
+      "field": "Democratization / comparative governance",
+      "deadline": "2027-03-15",
+      "route": "Nomination with dissertation committee member support letter; send dissertation to each prize committee member; self-nomination not explicitly stated",
+      "publication": "Dissertation completed and accepted in 2025 or 2026; publication restrictions unspecified",
+      "eligibility": "Dissertation on democratization or dynamics of democracy and authoritarianism; single-country studies eligible if comparative in perspective; membership not stated",
+      "url": "https://apsanet.org/membership/organized-sections/section35/",
+      "cycle": "2027 call; completed dissertation required",
+      "prize": "Not stated",
+      "fit": 5,
+      "added": "2026-12-21",
+      "checked": "2026-12-21"
     }
   ]
 }
