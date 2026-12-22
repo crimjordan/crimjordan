@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "awards": [
     {
       "id": "asc-carte",
@@ -1122,6 +1122,57 @@
       "fit": 5,
       "added": "2026-12-21",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "apsa-luebbert-article",
+      "title": "Luebbert Article Prize",
+      "org": "American Political Science Association",
+      "type": "Published article prize",
+      "field": "Comparative politics",
+      "deadline": "2027-03-01",
+      "route": "Self-nomination welcomed",
+      "publication": "Formal volume and issue publication in 2025 or 2026; online-first only excluded.",
+      "eligibility": "Comparative politics article; student status not excluded; membership and coauthor restrictions not specified.",
+      "url": "https://apsanet.org/membership/organized-sections/section20/",
+      "cycle": "2027 call",
+      "prize": "Not specified",
+      "fit": 5,
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "apsa-sage-paper",
+      "title": "Sage Paper Prize",
+      "org": "American Political Science Association",
+      "type": "Conference paper award",
+      "field": "Comparative politics",
+      "deadline": "2027-03-01",
+      "route": "Self-nomination welcomed",
+      "publication": "Publication restrictions not specified.",
+      "eligibility": "Paper presented at 2026 APSA Annual Meeting; membership and coauthor restrictions not specified.",
+      "url": "https://apsanet.org/membership/organized-sections/section20/",
+      "cycle": "2027 call; prior presentation required",
+      "prize": "Not specified",
+      "fit": 4,
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "apsa-cook-paper",
+      "title": "Timothy E. Cook Best Graduate Student Paper Award",
+      "org": "American Political Science Association",
+      "type": "Graduate student paper competition",
+      "field": "Political communication",
+      "deadline": "2027-03-01",
+      "route": "Nomination; self-nomination not specified",
+      "publication": "Must submit same version presented; publication restrictions not specified.",
+      "eligibility": "Graduate student paper presented at 2026 APSA annual meeting or Political Communication preconference; membership and coauthor restrictions not specified.",
+      "url": "https://apsanet.org/membership/organized-sections/section23/",
+      "cycle": "2027 call; prior presentation required",
+      "prize": "Not specified",
+      "fit": 3,
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
     }
   ]
 }
