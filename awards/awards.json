@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awards": [
     {
       "id": "asc-carte",
@@ -41,16 +41,16 @@
       "org": "American Society of Criminology",
       "type": "Poster",
       "field": "Criminology",
-      "deadline": "2027-06-24",
+      "deadline": "2027-06-01",
       "route": "Direct submission",
       "publication": "Poster / research",
-      "eligibility": "Full-time graduate students; all coauthors full-time graduate students. Conference submission deadline applies; send brief video by June 24.",
-      "url": "https://asc41.org/wp-content/uploads/2026_Criminologist_Nov_Dec_Final.pdf",
+      "eligibility": "Full-time graduate students; all coauthors full-time graduate students; postdocs ineligible. Portfolio maximum 15 pages. Submit electronically to committee chair; consult official call for conference requirements.",
+      "url": "https://asc41.org/about-asc/awards/",
       "cycle": "2027 call",
-      "prize": "Recognition",
+      "prize": "$1,000 / $600 / $400; meeting fee waiver may be requested",
       "fit": 4,
       "added": "2026-11-25",
-      "checked": "2026-11-25"
+      "checked": "2026-12-23"
     },
     {
       "id": "sssp-crime",
@@ -1173,6 +1173,23 @@
       "fit": 3,
       "added": "2026-12-22",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "mcja-student-paper",
+      "title": "Student Paper Awards — PhD Division",
+      "org": "Midwestern Criminal Justice Association",
+      "type": "Manuscript",
+      "field": "Criminology and criminal justice",
+      "deadline": null,
+      "route": "Direct submission",
+      "publication": "Prior publication restrictions not verified",
+      "eligibility": "Doctoral student lead author completing majority of research and writing; faculty coauthorship allowed; maximum 7,500 words. Official standing page lists July 15 without a year; 2027 cycle and membership restrictions not verified.",
+      "url": "https://mcja.org/annual-awards/student-paper-awards/",
+      "cycle": "Watchlist — standing July 15 deadline; 2027 call unconfirmed",
+      "prize": "$150",
+      "fit": 5,
+      "added": "2026-12-23",
+      "checked": "2026-12-23"
     }
   ]
 }
