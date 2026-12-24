@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "awards": [
     {
       "id": "asc-carte",
@@ -1190,6 +1190,23 @@
       "fit": 5,
       "added": "2026-12-23",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "acjs-rcj-student-scholarship",
+      "title": "Restorative and Community Justice Student Scholarship Awards",
+      "org": "Academy of Criminal Justice Sciences",
+      "type": "Student paper scholarship",
+      "field": "Restorative and community justice",
+      "deadline": "2026-11-30",
+      "route": "Direct submission by email",
+      "publication": "Completed paper or strong draft; prior publication restrictions unspecified",
+      "eligibility": "Undergraduate, master's or doctoral students; ACJS and section membership required. Individual papers prioritized; two student coauthors may split award. In-person, virtual or recorded presentation permitted; attendance not required.",
+      "url": "https://www.acjs.org/acjs-section-awards/",
+      "cycle": "2026–27 call closed; watchlist for next cycle",
+      "prize": "$250–$500",
+      "fit": 4,
+      "added": "2026-12-24",
+      "checked": "2026-12-24"
     }
   ]
 }
