@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-20T14:05:17.000Z",
+  "lastUpdated": "2026-12-26T14:20:47.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2970,11 +2970,29 @@ window.TRACKER_DATA = {
       "source": "Notify posting dated December 18, checked December 20, 2026; direct employer page not readable",
       "future": false,
       "dateAdded": "2026-12-20"
+    },
+    {
+      "id": "nyag-environmental-policy-2027",
+      "title": "Summer 2027 Student Assistant for Environmental Policy",
+      "organization": "New York State Office of the Attorney General",
+      "category": "Government & policy",
+      "arrangement": "Remote / hybrid",
+      "location": "Albany, NY / remote",
+      "pay": "$20.25/hour graduate rate",
+      "deadline": "February 26, 2027",
+      "eligibility": "Strong match",
+      "fit": 85,
+      "why": "Transferable government policy research, comparative legislation and data synthesis in an enforcement agency.",
+      "details": "May 17–July 9, 2027; 37.5 hours/week. Full-time graduate students eligible; environmental policy interest expected. Remote hires must complete payroll onboarding in person in New York.",
+      "url": "https://lgr.ag.ny.gov/ords/LGR.download_job_description?p_file=61898021127237656",
+      "source": "Official NY Attorney General posting verified December 26, 2026",
+      "future": false,
+      "dateAdded": "2026-12-26"
     }
   ],
-  "lastSearched": "2026-12-20T14:05:17.000Z",
+  "lastSearched": "2026-12-26T14:20:47.000Z",
   "newSinceLastRefresh": 1,
   "newJobIds": [
-    "ijm-merl-summer-2027"
+    "nyag-environmental-policy-2027"
   ]
 };
