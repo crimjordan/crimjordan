@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T14:20:47.000Z",
+  "lastUpdated": "2026-12-27T14:19:23.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -2988,11 +2988,29 @@
       "source": "Official NY Attorney General posting verified December 26, 2026",
       "future": false,
       "dateAdded": "2026-12-26"
+    },
+    {
+      "id": "dc-oag-public-safety-2027",
+      "title": "Student Intern – Summer 2027, Public Safety Division",
+      "organization": "District of Columbia Office of the Attorney General",
+      "category": "Justice & policing",
+      "arrangement": "In person",
+      "location": "Washington, DC",
+      "pay": "Not stated",
+      "deadline": "February 12, 2027",
+      "eligibility": "Strong match",
+      "fit": 94,
+      "why": "Juvenile justice, prosecution and public safety experience.",
+      "details": "Official vacancy #022-2026 explicitly invites undergraduate and graduate students; ten vacancies. Placement tailored to student interests and skills.",
+      "url": "https://oag.dc.gov/sites/default/files/2026-12/Student-Intern-Summer-2027-PSD.pdf",
+      "source": "DC OAG official vacancy announcement, checked December 27, 2026",
+      "future": false,
+      "dateAdded": "2026-12-27"
     }
   ],
-  "lastSearched": "2026-12-26T14:20:47.000Z",
+  "lastSearched": "2026-12-27T14:19:23.000Z",
   "newSinceLastRefresh": 1,
   "newJobIds": [
-    "nyag-environmental-policy-2027"
+    "dc-oag-public-safety-2027"
   ]
 }
