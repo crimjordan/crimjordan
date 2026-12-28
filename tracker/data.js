@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-27T14:19:23.000Z",
+  "lastUpdated": "2026-12-28T14:51:35.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -3006,11 +3006,48 @@ window.TRACKER_DATA = {
       "source": "DC OAG official vacancy announcement, checked December 27, 2026",
       "future": false,
       "dateAdded": "2026-12-27"
+    },
+    {
+      "id": "public-knowledge-siy-2027",
+      "title": "Summer 2027 Sherwin Lee Siy Tech Policy Internship",
+      "organization": "Public Knowledge",
+      "category": "Surveillance, tech & civil liberties",
+      "arrangement": "Hybrid",
+      "location": "Washington, DC",
+      "pay": "$10,000 stipend",
+      "deadline": "February 15, 2027 (rolling)",
+      "eligibility": "Strong match",
+      "fit": 96,
+      "why": "Privacy, AI accountability, digital civil liberties and federal technology policy.",
+      "details": "Open to graduate students in any degree program; 10 weeks, 35–40 hours/week, Monday–Thursday in office, Friday remote; accommodations possible.",
+      "url": "https://publicknowledge.applytojob.com/apply/vp29jb6Vay",
+      "source": "Public Knowledge official career page",
+      "future": false,
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "id": "nhfpi-policy-2027",
+      "title": "Summer 2027 Policy Intern",
+      "organization": "New Hampshire Fiscal Policy Institute",
+      "category": "Public policy & government",
+      "arrangement": "Hybrid",
+      "location": "Concord, NH",
+      "pay": "$25/hour",
+      "deadline": "See posting",
+      "eligibility": "Strong match",
+      "fit": 85,
+      "why": "Independent policy research and potential authored publication.",
+      "details": "Graduate students eligible; 8–12 weeks, 20–24 hours/week, office 1–2 days weekly.",
+      "url": "https://nhfpi.org/assets/2026/12/Summer-2027-NHFPI-Policy-Intern-Posting.pdf",
+      "source": "NHFPI official posting dated December 17, 2026",
+      "future": false,
+      "dateAdded": "2026-12-28"
     }
   ],
-  "lastSearched": "2026-12-27T14:19:23.000Z",
-  "newSinceLastRefresh": 1,
+  "lastSearched": "2026-12-28T14:51:35.000Z",
+  "newSinceLastRefresh": 2,
   "newJobIds": [
-    "dc-oag-public-safety-2027"
+    "public-knowledge-siy-2027",
+    "nhfpi-policy-2027"
   ]
 };
