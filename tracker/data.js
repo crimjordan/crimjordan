@@ -1,5 +1,5 @@
 window.TRACKER_DATA = {
-  "lastUpdated": "2026-12-28T14:51:35.000Z",
+  "lastUpdated": "2026-12-29T14:13:10.000Z",
   "jobs": [
     {
       "id": "aclu-cli-2027",
@@ -3042,12 +3042,29 @@ window.TRACKER_DATA = {
       "source": "NHFPI official posting dated December 17, 2026",
       "future": false,
       "dateAdded": "2026-12-28"
+    },
+    {
+      "id": "clear-brand-security-2027",
+      "title": "Brand Protection & Security Intelligence Intern",
+      "organization": "CLEAR",
+      "category": "Justice & policing",
+      "arrangement": "In person",
+      "location": "New York, NY",
+      "pay": "$45/hour",
+      "deadline": "Not stated",
+      "eligibility": "Strong match",
+      "fit": 83,
+      "why": "Applied security investigations, surveillance systems and fraud data analysis; corporate security rather than policy research.",
+      "details": "10 weeks, June–August 2027. Criminal justice master's students explicitly eligible; prior work experience, SQL, applied OSINT and writing sample required.",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8506274",
+      "source": "CLEAR official careers posting",
+      "future": false,
+      "dateAdded": "2026-12-29"
     }
   ],
-  "lastSearched": "2026-12-28T14:51:35.000Z",
-  "newSinceLastRefresh": 2,
+  "lastSearched": "2026-12-29T14:13:10.000Z",
+  "newSinceLastRefresh": 1,
   "newJobIds": [
-    "public-knowledge-siy-2027",
-    "nhfpi-policy-2027"
+    "clear-brand-security-2027"
   ]
 };
