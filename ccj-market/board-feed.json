@@ -66,34 +66,5 @@
       "matched": 0
     }
   ],
-  "candidates": [
-    {
-      "source": "Wichita State",
-      "url": "https://jobs.wichita.edu/jobs/assistant-professor-of-criminal-justice-homeland-security-wichita-kansas-united-states",
-      "title": "Assistant Professor of Criminal Justice - Homeland Security",
-      "first": "2026-12-30",
-      "last": "2026-12-30"
-    },
-    {
-      "source": "Wichita State",
-      "url": "https://jobs.wichita.edu/jobs/assistant-professor-of-criminal-justice-criminology-wichita-kansas-united-states",
-      "title": "Assistant Professor of Criminal Justice - Criminology",
-      "first": "2026-12-30",
-      "last": "2026-12-30"
-    },
-    {
-      "source": "Wichita State",
-      "url": "https://jobs.wichita.edu/jobs/assistant-professor-of-criminal-justice-corrections-wichita-kansas-united-states",
-      "title": "Assistant Professor of Criminal Justice - Corrections",
-      "first": "2026-12-30",
-      "last": "2026-12-30"
-    },
-    {
-      "source": "Wichita State",
-      "url": "https://jobs.wichita.edu/jobs/assistant-educator-assistant-teaching-professor-and-forensic-science-coordinator-wichita-kansas-united-states",
-      "title": "Assistant Educator/Assistant Teaching Professor and Forensic Science Coordinator",
-      "first": "2026-12-30",
-      "last": "2026-12-30"
-    }
-  ]
+  "candidates": []
 }
