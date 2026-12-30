@@ -156,6 +156,8 @@ def collect(browser, name):
 def merge(old, archive, observed, day):
     # A missing link is never a closure. Preserve original dates across retries.
     known={x["url"] for x in archive["jobs"]}
+    for job in archive["jobs"]:
+        known.update(link for link in job.get("crossPosts",[]) if isinstance(link,str))
     queue={x["url"]:x for x in old.get("candidates",[]) if x["url"] not in known}
     for url,item in observed.items():
         if url not in known:
