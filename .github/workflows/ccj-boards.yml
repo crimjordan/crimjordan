@@ -1,0 +1,60 @@
+name: CCJ public job boards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 13 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'ccj-market/collect.py'
+      - 'ccj-market/test_collect.py'
+permissions:
+  contents: read
+concurrency:
+  group: ccj-board-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0 && python -m playwright install --with-deps chromium
+      - working-directory: ccj-market
+        run: |
+          python -m unittest -v test_collect
+          python collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ccj-discovery
+          path: ccj-market/board-feed.json
+          if-no-files-found: error
+          retention-days: 14
+  publish:
+    needs: collect
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: ccj-discovery
+          path: collected
+      - run: |
+          python -m json.tool collected/board-feed.json >/dev/null
+          cp collected/board-feed.json ccj-market/board-feed.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- ccj-market/board-feed.json
+          git diff --cached --quiet || git commit -m 'Refresh CCJ public board discovery feed'
+          git push origin HEAD:main
