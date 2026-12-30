@@ -27,6 +27,8 @@ class BoardTests(unittest.TestCase):
         archive={'jobs':[{'url':'v'}]}
         result=merge({},archive,{'u':job,'v':{'url':'v'}},'2026-12-29')
         self.assertEqual(len(result),1)
+        reviewed={'jobs':[{'url':'primary','crossPosts':['u']}]}
+        self.assertEqual(merge({'candidates':result},reviewed,{'u':job},'2026-12-30'),[])
         self.assertEqual(result,merge({'candidates':result},archive,{},'2026-12-30'))
         updated=merge({'candidates':result},archive,{'u':job},'2026-12-30')[0]
         self.assertEqual((updated['first'],updated['last']),('2026-12-29','2026-12-30'))
