@@ -1,4 +1,4 @@
-// Common 2026 single-filer comparison model. Annual US dollars.
+// Common 2026 single-filer comparison model. Annual US dollars. ND brackets from https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2025-iit/28709-form-nd-1es-2026.pdf
 const Tax=(()=>{
 const costs={"13121":[55599,44906],"17031":[52909,42646],"17119":[44280,36115],"18003":[44497,36994],"19103":[44197,36786],"20173":[42958,35535],"22071":[42206,35548],"23019":[49871,40953],"25025":[69891,55373],"34021":[52812,43713],"34039":[55970,46049],"36001":[50442,41200],"36067":[47543,39045],"36081":[73265,57865],"42027":[50522,41696],"42043":[47734,39564],"48471":[39009,33810],"50023":[49897,41446],"09110":[51691,42256],"06073":[68389,55040],"06065":[59991,49103],"08031":[55384,45533],"06037":[60161,49255]}
 const cities={"State College, PA":"42027","Boston, MA":"25025","Queens, NY":"36081","New Orleans, LA":"22071","Hartford, CT":"09110","Middletown, PA":"42043","Huntsville, TX":"48471","San Diego, CA":"06073","Chicago, IL":"17031","Orono, ME":"23019","Iowa City, IA":"19103","Northfield, VT":"50023","Riverside, CA":"06065","Ewing, NJ":"34021","Albany, NY":"36001","Edwardsville, IL":"17119","Atlanta, GA":"13121","Wichita, KS":"20173","Syracuse, NY":"36067","Fort Wayne, IN":"18003","Long Beach, CA":"06037","Union, NJ":"34039","Denver, CO":"08031"}
@@ -30,6 +30,7 @@ function stateTax(s,g){
  case 'LA':return (g-12875)*.03
  case 'MA':return (g-4400-2000)*.05
  case 'ME':return brackets(g-5300-15700*Math.min(1,positive((177250-g)/75000)),0,5.8,27400,6.75,64850,7.15)
+ case 'ND':return brackets(taxable,0,0,49575,1.95,250400,2.5)
  case 'NJ':return brackets(g-1000,0,1.4,20000,1.75,35000,3.5,40000,5.525,75000,6.37)
  case 'NY':{
  let x=g-8000,t=brackets(x,0,3.9,8500,4.4,11700,5.15,13900,5.4,80650,5.9)
