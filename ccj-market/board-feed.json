@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "reports": [
     {
       "source": "ACJS",
@@ -46,7 +46,7 @@
       "url": "https://recruit.ap.uci.edu/apply",
       "status": "checked",
       "pages": 1,
-      "scanned": 327,
+      "scanned": 300,
       "matched": 0
     },
     {
@@ -54,7 +54,7 @@
       "url": "https://aprecruit.ucr.edu/apply",
       "status": "checked",
       "pages": 1,
-      "scanned": 109,
+      "scanned": 97,
       "matched": 0
     },
     {
@@ -62,7 +62,7 @@
       "url": "https://recruit.apo.ucla.edu/apply",
       "status": "checked",
       "pages": 1,
-      "scanned": 252,
+      "scanned": 240,
       "matched": 0
     }
   ],
