@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "reports": [
     {
       "source": "ACJS",
@@ -62,7 +62,7 @@
       "url": "https://recruit.apo.ucla.edu/apply",
       "status": "checked",
       "pages": 1,
-      "scanned": 240,
+      "scanned": 232,
       "matched": 0
     }
   ],
